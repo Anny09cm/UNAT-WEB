@@ -85,27 +85,40 @@ main {
     margin-top: 70px;
     padding: 10px;
 }
+main h2 {
+    text-align: center;
+}
 section {
     margin-top: 20px;
     margin-bottom: 40px;
 }
+section article {
+    margin-top: 20px;
+    text-align: center;
+}
+section p {
+    text-align: justify;
+    padding: 20px;
+    line-height: 2.0;
+}
 .contenedor-licenciaturas {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
+    justify-content: space-around;
+    gap: 25px;
     margin-top: 20px;
 }
 .card-licenciatura {
     background-color: white;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    width: 300px;
+    width: 250px;
     padding: 20px;
     text-align: center;
 }
 .card-licenciatura h3 {
     margin-top: 10px;
+    font-size: 15px;
 }
 .card-licenciatura img {
     width: 100%;
