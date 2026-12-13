@@ -1,54 +1,82 @@
-*{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
-html{
+
+html {
     scroll-behavior: smooth;
 }
-@media (prefers-reduced-motion: reduce){
-    html{
+
+@media (prefers-reduced-motion: reduce) {
+    html {
         scroll-behavior: auto;
     }
 }
-body{
+
+body {
     margin: 0;
-    padding: 0;
+    padding: 20px;
+    font-family: 'Montserrat', sans-serif;
 }
-header{
+
+header {
     background-color: #142D48;
     display: flex;
     justify-content: space-between;
+    align-items: center;
     position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
     padding: 20px;
-    text-align: center;
+    z-index: 1000;
 }
-header h1{
+
+header h1 {
     color: white;
     font-size: 24px;
 }
-ul{
+
+.menu > ul {
     display: flex;
-    justify-content: space-between;
+    gap: 20px;
+}
+
+.menu li {
     list-style: none;
-    gap: 10px;
+    position: relative; 
 }
-.menu li{
-    position: relative;
-    cursor: pointer;
-}
-.menu a{
+
+.menu a {
     display: block;
     text-decoration: none;
     color: white;
     border-radius: 5px;
+    padding: 8px 12px;
 }
-.menu li a:hover{
+
+.menu li a:hover {
     background-color: #0A1B2D;
 }
-.submenu{
+.submenu {
     display: none;
-    position:absolute;
+    position: absolute;
     top: 100%;
+    left: 0;
+    background-color: #142D48;
+    min-width: 180px;
+    padding: 8px 0;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
+
+.menu-item:hover > .submenu {
+    display: block;
+}
+
+.submenu a {
+    text-align: left;
+    border-radius: 0;
+}
+
