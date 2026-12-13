@@ -1,0 +1,54 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce){
+    html{
+        scroll-behavior: auto;
+    }
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: #142D48;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+header h1{
+    color: white;
+    font-size: 24px;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+}
+.menu li{
+    position: relative;
+    cursor: pointer;
+}
+.menu a{
+    display: block;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+.menu li a:hover{
+    background-color: #0A1B2D;
+}
+.submenu{
+    display: none;
+    position:absolute;
+    top: 100%;
+}
