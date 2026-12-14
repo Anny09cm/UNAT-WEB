@@ -111,7 +111,7 @@ section p {
 .card-licenciatura {
     background-color: white;
     border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
     width: 250px;
     padding: 20px;
     text-align: center;
@@ -164,4 +164,13 @@ section p {
 }
 .card-plantel p {
     margin-top: 20px;
+}
+footer {
+    background-color: #142D48;
+    text-align: center;
+    padding: 30px;
+}
+footer p {
+    font-size: 14px;
+    color: white;
 }
