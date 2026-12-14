@@ -138,3 +138,30 @@ section p {
     padding: 5px 10px;
     display: inline-block;
 }
+.contenedor-planteles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 25px;
+    margin-top: 20px;
+}
+.card-plantel {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+}
+.card-plantel h3 {
+    margin-top: 10px;
+    font-size: 15px;
+}
+.card-plantel img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.card-plantel p {
+    margin-top: 20px;
+}
